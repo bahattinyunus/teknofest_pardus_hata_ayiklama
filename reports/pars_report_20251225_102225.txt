@@ -1,0 +1,16 @@
+============================================================
+ PARS-ANALIZ SYSTEM REPORT
+ Date: 2025-12-25 10:22:25.829446
+============================================================
+
+--- [ Dependency Tracer ] ---
+ > [ERR] 'dpkg' command not found. Is this a Debian-based system?
+
+--- [ Kernel Neural Net ] ---
+ > [OK] Kernel status nominal.
+
+--- [ Log Sentry ] ---
+ > [ERR] Could not access syslog. Are you root?
+
+============================================================
+ End of Report.
